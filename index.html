@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vectrovideo - software for the web</title>
+<meta name="claude:search" content="Fictional 2002-era homepage for Vectrovideo, a small software company and maker of Speedframe. Retro web design modeled on the early-2000s Macromedia homepage: gray header, green hero banner, three-column news grid. Also known as a nostalgic Flash-era company site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#fff;--head:#eee;--bar:#f5f5f5;--text:#222;--link:#333399;--sec:#6c7fa6;--line:#ddd;--orange:#e8832a;--green:#3a9a3a;--box:#fafafa;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15171c;--head:#23262e;--bar:#1d2027;--text:#ddd;--link:#9aa6ff;--sec:#8fa3cc;--line:#333844;--box:#1b1e25}}
+:root[data-theme="dark"]{--bg:#15171c;--head:#23262e;--bar:#1d2027;--text:#ddd;--link:#9aa6ff;--sec:#8fa3cc;--line:#333844;--box:#1b1e25}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:13px/1.35 Verdana,Arial,sans-serif;max-width:700px;margin:0 auto}
+a{color:var(--link);font-weight:bold;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{background:var(--head);padding:12px 10px 10px;display:flex;justify-content:space-between;align-items:flex-end;gap:8px;flex-wrap:wrap}
+.logo{display:flex;align-items:flex-end;gap:6px;font:12px Verdana,sans-serif;color:#555}
+.logo b{font:bold 22px Arial,sans-serif;letter-spacing:-1px;color:#222}
+.logo i{font-style:italic;margin-bottom:3px}
+.search{display:flex;gap:2px}
+.search input{width:130px;border:1px solid #bbb;font-size:11px;padding:2px}
+.search button{background:#666;color:#fff;border:0;font-size:9px;font-weight:bold;padding:3px 7px}
+.fp{display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bar);padding:6px 10px;font-size:10px;flex-wrap:wrap}
+.hero{background:var(--green);color:#fff;padding:28px 20px 22px;display:flex;gap:16px;align-items:center;justify-content:space-between}
+.hero small{font:22px Arial,sans-serif;display:block}
+.hero h1{font:bold 40px/1 Arial,sans-serif;margin:2px 0 14px;letter-spacing:-1px}
+.hero p{font:17px/1.25 Arial,sans-serif;margin:0 0 20px}
+.hero a{color:#fff;display:block;margin:3px 0;font-size:12px}
+.box{width:96px;height:110px;flex:none;background:#14266b;border:1px solid #0a1648;position:relative;box-shadow:4px 4px 0 rgba(0,0,0,.25)}
+.box svg{position:absolute;inset:8px 0 0 8px}
+.grid{display:grid;grid-template-columns:1fr 1.5fr 1fr;border-top:6px solid var(--line)}
+.grid>div{padding:12px 10px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid>div:nth-child(3n){border-right:0}
+h3{font:normal 11px Verdana,sans-serif;color:var(--sec);margin:0 0 10px;text-transform:uppercase}
+ul{list-style:none;margin:0;padding:0}
+li{margin:0 0 4px}
+li:before{content:"\00b7 ";color:var(--link);font-weight:bold}
+.more{display:block;margin-top:8px}
+.more:after,.arr:after{content:" \00bb";color:var(--orange)}
+.p{margin:0 0 6px}
+.tile{height:40px;background:#c8102e;margin-bottom:8px;color:#fff;font:bold 15px/40px Arial,sans-serif;text-align:center}
+.get{display:inline-block;border:1px solid #333;background:var(--box);font-size:9px;padding:2px 4px;margin-bottom:8px}
+.foot{padding:14px 10px 20px;font-size:11px;color:#777;text-align:center}
+.foot a{font-weight:normal;color:#777;text-decoration:underline}
+@media (max-width:560px){.grid{grid-template-columns:1fr}.grid>div{border-right:0}.hero h1{font-size:32px}.box{display:none}}
+</style>
+</head>
+<body>
+<div class="top">
+ <div class="logo">
+  <svg width="40" height="30" viewBox="0 0 40 30" aria-hidden="true"><path d="M2 2h10l8 20 8-20h10L24 28H16z" fill="#3a9a3a"/><path d="M14 2h6l-2 6z" fill="#14266b"/></svg>
+  <b>vectrovideo</b><i>software for the web</i>
+ </div>
+ <div class="search"><input type="text" aria-label="Search"><button type="button">SEARCH</button></div>
+</div>
+<div class="fp"><span>To view this site, install <a href="#">Flash Player 6</a>.</span><span>If you have the Flash Player 6, <a href="#">click here</a>.</span></div>
+
+<div class="hero">
+ <div>
+  <small>vectrovideo</small>
+  <h1>Speedframe 2</h1>
+  <p>Work faster. Ship smaller.<br>Built for speed from the first click.</p>
+  <a href="#">learn more &raquo;</a>
+  <a href="#">download the free trial &raquo;</a>
+ </div>
+ <div class="box"><svg width="80" height="90" viewBox="0 0 80 90" aria-hidden="true"><path d="M10 10h16l14 34 14-34h16L48 80H32z" fill="#3a9a3a"/></svg></div>
+</div>
+
+<div class="grid">
+ <div>
+  <ul>
+   <li><a href="#">Developers</a></li>
+   <li><a href="#">Business</a></li>
+   <li><a href="#">Educators</a></li>
+   <li><a href="#">Students</a></li>
+   <li><a href="#">Partners</a></li>
+   <li><a href="#">Press</a></li>
+  </ul>
+ </div>
+ <div>
+  <h3>News</h3>
+  <ul>
+   <li><a href="#">Speedframe 2 Now Available</a></li>
+   <li><a href="#">Vectrovideo Unveils Faster Core Engine</a></li>
+   <li><a href="#">Speedframe Adds Smaller File Export</a></li>
+   <li><a href="#">Vectrovideo Introduces the Speedframe Player</a></li>
+   <li><a href="#">Customers Share Their Speedframe Projects</a></li>
+   <li><a href="#">Vectrovideo Training Now Open</a></li>
+  </ul>
+  <a class="more" href="#">more news</a>
+ </div>
+ <div>
+  <h3>Site of the Day</h3>
+  <div class="tile">CASE STUDY</div>
+  <p class="p"><a href="#">Projects Built with Speedframe</a><br>See how teams use Speedframe to get work done.</p>
+  <a class="arr" href="#">visit showcase</a>
+ </div>
+
+ <div>
+  <h3>Online Forums</h3>
+  <ul>
+   <li><a href="#">Speedframe</a></li>
+   <li><a href="#">Tips and Tricks</a></li>
+   <li><a href="#">Feature Requests</a></li>
+   <li><a href="#">Preview Release</a></li>
+  </ul>
+  <a class="more" href="#">more forums</a>
+ </div>
+ <div>
+  <h3>Learn</h3>
+  <ul>
+   <li><a href="#">New Speedframe Tutorials Now Open</a></li>
+   <li><a href="#">Build It: Your First Project</a></li>
+   <li><a href="#">Speedframe and Templates: Reuse Your Work</a></li>
+   <li><a href="#">Performance Tips for Faster Projects</a></li>
+  </ul>
+  <a class="more" href="#">visit the developer center</a>
+ </div>
+ <div>
+  <h3>Events</h3>
+  <p class="p"><a href="#">Working at Speed Seminar</a></p>
+  <p class="p">Watch a project built from scratch in under an hour, and see how Speedframe keeps up.</p>
+  <a class="arr" href="#">more events</a>
+ </div>
+
+ <div>
+  <span class="get">GET SPEEDFRAME<br>FREE TRIAL</span>
+  <p class="p">Join thousands of users who get more done with Speedframe.</p>
+ </div>
+ <div>
+  <h3>Spotlight</h3>
+  <p class="p"><a href="#">Small Teams</a></p>
+  <p class="p">Small teams and solo creators use Speedframe to finish projects for the web, without the big-company price tag.</p>
+  <a class="arr" href="#">more about our community</a>
+ </div>
+ <div>
+  <h3>Training</h3>
+  <p class="p"><a href="#">Learn How to Use Speedframe</a></p>
+  <p class="p">Broaden your skills with guides, sample files and video lessons.</p>
+  <a class="arr" href="#">more about training</a>
+ </div>
+</div>
+
+<div class="foot">
+ &copy;1999-2002 Vectrovideo, Inc. <a href="#">All rights reserved.</a><br>
+ Use of this website signifies your agreement to the <a href="#">Terms of Use</a>.<br>
+ <a href="#">Privacy</a> | <a href="#">Site Map</a> | <a href="#">Contact us</a> | <a href="#">Accessibility</a>
+</div>
+</body>
+</html>
